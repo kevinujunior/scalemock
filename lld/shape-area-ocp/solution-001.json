@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "platform": "ScaleMock",
+  "repository": "kevinujunior/scalemock",
+  "branch": "main",
+  "sheet": "lld",
+  "problem": "shape-area-ocp",
+  "solutionId": "solution-001",
+  "savedAt": "2026-12-23T20:03:08.826Z",
+  "files": {
+    "Main.java": "public class Main {\n    public static void main(String[] args) {\n        // OCP: polymorphic area(), no type switch.\n        // Start your implementation here\n\n    }\n}",
+    "Hello.java": "public class Hello {\n   //ayoooo \n}"
+  }
+}
