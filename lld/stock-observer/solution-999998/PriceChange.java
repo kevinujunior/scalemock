@@ -1,0 +1,1 @@
+record PriceChange(String symbol, int oldPrice, int newPrice) {}
