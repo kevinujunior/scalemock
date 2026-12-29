@@ -1,0 +1,1 @@
+record Trip(double km, double minutes, boolean pool, boolean highDemand, LocalTime time) {}
